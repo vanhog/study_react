@@ -1,19 +1,30 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
 dist-ssr
 *.local
 
+
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+logs
+yarn-error.log*
+lerna-debug.log*
+
 # Editor directories and files
-.vscode/*
+.vscode/
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -23,8 +34,10 @@ dist-ssr
 *.sln
 *.sw?
 
-eslint.config.js
-package.json
-package-lock.json
-vite.config.js
+# OS files
+.DS_Store
+Thumbs.db
 
+# Misc
+*.swp
+*.swo
